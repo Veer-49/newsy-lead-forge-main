@@ -5,7 +5,7 @@ I want to build the landing page for advertising agency which should :
 - Website UI should be exactly like newspaper.
 - It should have all details about list of publishers, types of newspaper ads, why newspaper ads are better vs digital, tv, outdoor, radio and other top media's.
 - Case studies
-- why smarads is the best newspaper advertising agency
+- why SmartAds is the best newspaper advertising agency
 - CTA Button along with Lead capturing form.
 - It should be Lead capturing magnet as well
 

@@ -12,4 +12,8 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  nitro: {
+    // Build for Vercel when outside the Lovable sandbox (Lovable overrides this to cloudflare-module).
+    preset: "vercel",
+  },
 });

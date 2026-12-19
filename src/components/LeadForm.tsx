@@ -41,7 +41,7 @@ export function LeadForm({ compact = false }: { compact?: boolean }) {
         <p className="font-head text-xs uppercase tracking-[0.3em] text-stamp">Stop press</p>
         <h3 className="mt-3 text-3xl font-bold">Your media kit is on the way</h3>
         <p className="mt-3 font-body text-sm text-muted-foreground">
-          A Smarads planner will call within one working hour with rate cards, circulation figures
+          A SmartAds planner will call within one working hour with rate cards, circulation figures
           and the next available release dates.
         </p>
       </div>
@@ -61,7 +61,7 @@ export function LeadForm({ compact = false }: { compact?: boolean }) {
         Get the 2026 Newspaper Rate Card + Circulation Report
       </h3>
       <p className="mt-2 font-body text-sm text-muted-foreground">
-        48-page PDF: ad sizes, prices and readership for 3,000+ dailies — plus a free plan for your
+        48-page PDF: ad sizes, prices and readership for 10,000+ dailies — plus a free plan for your
         budget.
       </p>
 
