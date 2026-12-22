@@ -1,27 +1,6 @@
-import { createFileRoute } from "@tanstack/react-router";
 import { LeadForm } from "@/components/LeadForm";
 import press from "@/assets/press.jpg";
 import readers from "@/assets/readers.jpg";
-
-export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "SmartAds | Newspaper Advertising Agency — Book Print Ads" },
-      {
-        name: "description",
-        content:
-          "SmartAds plans and books newspaper advertising in 10,000+ dailies: display, classified, jackets and inserts. Get the free 2026 rate card.",
-      },
-      { property: "og:title", content: "SmartAds | Newspaper Advertising Agency — Book Print Ads" },
-      {
-        property: "og:description",
-        content:
-          "SmartAds plans and books newspaper advertising in 10,000+ dailies: display, classified, jackets and inserts. Get the free 2026 rate card.",
-      },
-    ],
-  }),
-  component: Index,
-});
 
 const publishers = [
   { name: "The Times of India", lang: "English", reach: "5.6M", cities: "15–20 editions" },
@@ -41,27 +20,27 @@ const publishers = [
 const adTypes = [
   {
     name: "Front Page Display",
-    price: "₹1,50,000",
+    price: "₹500 / sq cm",
     body: "Solus strips, ears and masthead units — the single highest-recall position in print.",
   },
   {
     name: "Full & Half Page",
-    price: "₹1,00,000 onwards",
+    price: "₹200 / sq cm",
     body: "Colour display for launches, offers and public notices. Booked by section and edition.",
   },
   {
     name: "Classified Text & Display",
-    price: "₹300 onwards",
+    price: "₹150 / sq cm",
     body: "Matrimonial, recruitment, tender, property, obituary and name-change notices.",
   },
   {
     name: "Jackets & Wraps",
-    price: "₹3,50,000 onwards",
+    price: "₹300–500 / sq cm",
     body: "Your brand becomes the newspaper's cover — impossible to skip, impossible to block.",
   },
   {
     name: "Inserts & Sampling",
-    price: "₹1.00 / copy",
+    price: "from ₹1.50 / insert",
     body: "Leaflets, catalogues and sachets hand-delivered inside the paper to chosen pincodes.",
   },
   {
@@ -204,7 +183,7 @@ const reasons = [
   },
 ];
 
-function Index() {
+export default function App() {
   return (
     <div className="min-h-screen">
       {/* Masthead */}
@@ -366,6 +345,9 @@ function Index() {
             </article>
           ))}
         </div>
+        <p className="mt-3 font-head text-[0.65rem] uppercase tracking-[0.2em] text-muted-foreground">
+          Note: Rates may vary depending on the publication and location.
+        </p>
       </Section>
 
       {/* Comparison */}
